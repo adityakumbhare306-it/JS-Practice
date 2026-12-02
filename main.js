@@ -74,3 +74,40 @@ if (num % 2 === 0) {
 else {
  console.log(num, 'is odd')
 } */
+
+// conditional statements 
+
+/* let mode = 'dark';
+let colour;
+
+if (mode === 'dark') {
+ colour = 'black' 
+}
+else if (mode === 'blue') {
+ colour = 'blue'
+}
+else if (mode === 'pink') {
+ colour = 'pink'
+}
+else {
+ colour = 'white'
+}
+console.log (colour); */
+
+// ternary operators 
+
+/* let age = 22;
+
+let result = age >= 18 ? 'adult' : 'not adult' 
+console.log(result); */
+
+/*MDN Docs // search Google Chrome */
+
+// pratice 
+
+let num = prompt('enter a number:');
+if (num % 5 === 0) {
+ console.log(num, 'is a multiple of 5');
+} else {
+ console.log(num, 'is NOT a multiple of 5');
+}
